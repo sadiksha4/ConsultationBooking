@@ -2,58 +2,150 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Consultation Appointment Booking</title>
+    <title>SadiConsult - Consultation Appointment Booking</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- LINK TO CSS -->
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <div class="banner">
-        <h1>Consultation Booking</h1>
-        <p>Schedule a consultation easily using the form below.</p>
-    </div>
+    <!-- TOP NAVBAR -->
+    <header class="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                Sadi<span>Consult</span>
+            </div>
 
-    <!-- FORM BOX -->
-    <div class="container">
-        <h2>Book a Consultation</h2>
+            <nav class="nav-links">
+                <a href="#booking">Book Now</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
 
-        <label>Full Name</label>
-        <input type="text" placeholder="Enter your full name">
+            <div class="nav-badge">
+                Online & In-person Consultations
+            </div>
+        </div>
+    </header>
 
-        <label>Email Address</label>
-        <input type="email" placeholder="example@email.com">
+    <!-- HERO / MAIN CONTENT -->
+    <main class="hero">
+        <div class="hero-inner">
 
-        <label>Phone Number</label>
-        <input type="text" placeholder="98XXXXXXXX">
+            <!-- LEFT SIDE: INTRO + HIGHLIGHTS -->
+            <section class="hero-info" id="about">
+                <h1>Book a Professional Consultation</h1>
+                <p class="hero-text">
+                    Schedule a one-to-one consultation to discuss your goals, questions, or challenges.
+                    Choose your preferred date, time, and consultation type—we’ll confirm your appointment shortly.
+                </p>
 
-        <label>Consultation Type</label>
-        <select>
-            <option disabled selected>Select a consultation</option>
-            <option>General Consultation</option>
-            <option>Business / Career Consultation</option>
-            <option>Health Consultation</option>
-            <option>Technical / IT Consultation</option>
-            <option>Personal Guidance Consultation</option>
-        </select>
+                <div class="highlights">
+                    <div class="highlight-item">
+                        <div class="dot"></div>
+                        <p>Personalized 1:1 sessions</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="dot"></div>
+                        <p>Available for business, career, health, and personal topics</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="dot"></div>
+                        <p>Secure and confidential discussions</p>
+                    </div>
+                </div>
 
-        <label>Preferred Date</label>
-        <input type="date">
+                <div class="info-card" id="contact">
+                    <h2>Need help before booking?</h2>
+                    <p>Email: <span>info@sadiconsult.demo</span></p>
+                    <p>Phone: <span>+977-9800100100</span></p>
+                    <p class="small"></p>
+                </div>
+            </section>
 
-        <label>Preferred Time</label>
-        <input type="time">
+            <!-- RIGHT SIDE: BOOKING FORM -->
+            <section class="booking-card" id="booking">
+                <div class="badge">Step 1 · Request an appointment</div>
 
-        <label>Additional Notes (Optional)</label>
-        <textarea rows="3" placeholder="Describe your concern or request..."></textarea>
+                <h2>Consultation Booking Form</h2>
 
-        <button>Book Appointment</button>
-    </div>
+                <p class="booking-subtitle">
+                    Please fill in your details and preferred schedule. We’ll get back to you with a confirmation.
+                </p>
 
-    <footer>
-        © 2025 Consultation Booking System · All Rights Reserved
+                <form class="booking-form" action="#" method="post">
+
+                    <!-- Full Name + Email -->
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="fullName">Full Name</label>
+                            <input id="fullName" type="text" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email Address</label>
+                            <input id="email" type="email" placeholder="example@email.com" required>
+                        </div>
+                    </div>
+
+                    <!-- Phone + Consultation Type -->
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="phone">Phone Number</label>
+                            <input id="phone" type="text" placeholder="9__________">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="consultType">Consultation Type</label>
+                            <select id="consultType" required>
+                                <option disabled selected value="">Select a consultation</option>
+                                <option>General Consultation</option>
+                                <option>Business / Career Consultation</option>
+                                <option>Health Consultation</option>
+                                <option>Technical / IT Consultation</option>
+                                <option>Personal Guidance Consultation</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Date + Time -->
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="date">Preferred Date</label>
+                            <input id="date" type="date" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="time">Preferred Time</label>
+                            <input id="time" type="time" required>
+                        </div>
+                    </div>
+
+                    <!-- Notes -->
+                    <div class="form-field">
+                        <label for="notes">Additional Notes (Optional)</label>
+                        <textarea id="notes" rows="3" placeholder="Share any background information, questions, or preferences..."></textarea>
+                    </div>
+
+                    <!-- Submit -->
+                    <button type="submit" class="btn-primary">
+                        Submit Booking Request
+                    </button>
+
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>© 2025 SadiConsult · Consultation Booking UI · Designed by Sadiksha</p>
     </footer>
 
 </body>
